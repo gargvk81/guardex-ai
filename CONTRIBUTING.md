@@ -90,6 +90,14 @@ This project uses **`main`** as the default branch. Open PRs against `main`.
 - Keep PRs small and focused - one feature or fix per PR.
 - Rebase (don't merge) `main` into your branch before requesting review.
 
+## Code of Conduct
+
+All contributors are expected to follow the project's [Code of Conduct](CODE_OF_CONDUCT.md). Please be respectful and inclusive in all interactions.
+
+## Continuous Integration
+
+The project uses GitHub Actions to run the test suite and linting on every push and pull request. Ensure your changes pass all CI checks before merging.
+
 ## Security
 
 If you discover a security vulnerability, **do NOT open a public issue**. Please see [SECURITY.md](SECURITY.md) for responsible disclosure instructions.
